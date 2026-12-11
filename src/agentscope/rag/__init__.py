@@ -19,11 +19,13 @@ from ._vdb import (
     DocumentSummary,
     ElasticsearchStore,
     MilvusLiteStore,
+    ValkeyStore,
     VectorStoreBase,
     VectorRecord,
     VectorSearchResult,
     QdrantStore,
     MongoDBStore,
+    ZvecStore,
 )
 from ._knowledge import KnowledgeBase
 
@@ -42,10 +44,12 @@ __all__ = [
     "WordParser",
     "ExcelParser",
     "Section",
+    "ValkeyStore",
     "VectorStoreBase",
     "VectorRecord",
     "VectorSearchResult",
     "QdrantStore",
     "KnowledgeBase",
     "MongoDBStore",
+    "ZvecStore",
 ]

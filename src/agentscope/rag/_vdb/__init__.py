@@ -7,10 +7,9 @@ from ._vector_store import (
     VectorSearchResult,
     VectorStoreBase,
 )
-from ._qdrant import QdrantStore
-from ._mongodb import MongoDBStore
-from ._milvus_lite import MilvusLiteStore
 from ._elasticsearch import ElasticsearchStore
+from ._zvec import ZvecStore
+from ._valkey import ValkeyStore
 
 __all__ = [
     "DocumentSummary",
@@ -21,4 +20,6 @@ __all__ = [
     "VectorSearchResult",
     "QdrantStore",
     "MongoDBStore",
+    "ZvecStore",
+    "ValkeyStore",
 ]
